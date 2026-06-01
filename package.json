@@ -1,0 +1,11 @@
+{
+  "name": "study-admin-system",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"pnpm --filter server dev\" \"pnpm --filter web dev\"",
+    "install:all": "pnpm -r install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

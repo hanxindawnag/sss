@@ -1,0 +1,19 @@
+name: DeepSeek V4 Config
+version: 1.0.0
+schema: v1
+
+models:
+  - name: DeepSeek V4 Flash
+    provider: openai
+    model: deepseek-v4-flash
+    apiKey: sk-99ab3a98c84b4afeadd67d791661c9cc
+    apiBase: https://api.deepseek.com/v1
+
+  - name: DeepSeek V4 Pro
+    provider: openai
+    model: deepseek-v4-pro
+    apiKey: sk-99ab3a98c84b4afeadd67d791661c9cc
+    apiBase: https://api.deepseek.com/v1
+
+# 下面不用动
+mcpServers: []

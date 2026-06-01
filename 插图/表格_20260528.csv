@@ -1,0 +1,9 @@
+﻿请求接口,平均响应时间 (ms),最大响应时间 (ms)
+GET /api/subjects,15,45
+GET /api/tasks,18,52
+GET /api/study-sessions,22,68
+GET /api/analytics/daily,25,75
+GET /api/analytics/by-subject,28,82
+GET /api/analytics/summary,35,95
+GET /api/reports/weekly,42,110
+GET /api/reminders,20,58
